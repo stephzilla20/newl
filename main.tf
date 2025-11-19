@@ -15,7 +15,7 @@ provider "github" {
 
 
 resource "github_repository" "my_repo" {
-  name        = "newl"       # This is the actual name of the repository on GitHub
+  name        = "new1"       # This is the actual name of the repository on GitHub
   description = "A repository created with Terraform"  # Optional: Description of the repository
   private     = false                # Set to true for a private repository, false for public
 }
